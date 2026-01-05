@@ -7,11 +7,10 @@ __pycache__/
 .venv/
 
 # Data (important!)
-data/
-*.json
 *.jsonl
 *.parquet
 *.gz
+*.zip
 
 # Jupyter
 .ipynb_checkpoints/
